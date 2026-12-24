@@ -6,14 +6,6 @@ pipeline {
         IMAGE_TAG  = "v1.${BUILD_NUMBER}"
     }
 
-    stages {
-        stage('Checkout Code') {
-            steps {
-                echo "Pulling latest code from GitHub..."
-                checkout scm
-            }
-        }
-
         stage('Syntax Check') {
             steps {
                 echo "Validating Python syntax on ${NODE_NAME}..."
