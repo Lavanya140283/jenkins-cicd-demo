@@ -6,6 +6,7 @@ pipeline {
         IMAGE_TAG  = "v1.${BUILD_NUMBER}"
     }
 
+    stages {
         stage('Syntax Check') {
             steps {
                 echo "Validating Python syntax on ${NODE_NAME}..."
